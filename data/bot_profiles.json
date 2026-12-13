@@ -1,0 +1,124 @@
+{
+  "_note": "AI difficulty settings. PROVISIONAL: tuned only on the tuning split of src/experiments/exp_human_bot.py (bot vs. simulated hints), NOT calibrated against real human players. Re-tune after play-testing with people. familiarity uses the FastText vocabulary order (Common Crawl frequency rank) as an APPROXIMATE word frequency, not a real frequency dictionary.",
+  "common": {
+    "bands": [
+      [
+        95,
+        1.0
+      ],
+      [
+        85,
+        0.6
+      ],
+      [
+        70,
+        0.3
+      ]
+    ],
+    "far_below": 70,
+    "hub_correction": 0.5,
+    "spelling_penalty": 0.06,
+    "softmax_pool": 40,
+    "few_hint_uncertainty": 1.5,
+    "redundant_hint_cos": 0.55
+  },
+  "easy": {
+    "label": "초급",
+    "pool_rank": 10000,
+    "assoc_per_hint": 15,
+    "hint_memory": 2,
+    "coverage_weight": 0.15,
+    "familiarity_weight": 0.35,
+    "negative_weight": 0.0,
+    "temperature": 0.12,
+    "piece_ratio": 0.8,
+    "piece_min_phase": 3,
+    "setter_pool_rank": 10000,
+    "setter_indirect_hints": [
+      1,
+      2
+    ],
+    "setter_indirect_band": [
+      4,
+      20
+    ],
+    "setter_close_band": [
+      0,
+      6
+    ],
+    "think_hint": [
+      3,
+      8
+    ],
+    "think_guess_fraction": [
+      0.1,
+      0.35
+    ]
+  },
+  "normal": {
+    "label": "중급",
+    "pool_rank": 20000,
+    "assoc_per_hint": 45,
+    "hint_memory": 6,
+    "coverage_weight": 0.3,
+    "familiarity_weight": 0.2,
+    "negative_weight": 0.3,
+    "temperature": 0.07,
+    "piece_ratio": 0.6,
+    "piece_min_phase": 2,
+    "setter_pool_rank": 20000,
+    "setter_indirect_hints": [
+      2,
+      4
+    ],
+    "setter_indirect_band": [
+      8,
+      40
+    ],
+    "setter_close_band": [
+      0,
+      8
+    ],
+    "think_hint": [
+      4,
+      10
+    ],
+    "think_guess_fraction": [
+      0.1,
+      0.3
+    ]
+  },
+  "hard": {
+    "label": "고급",
+    "pool_rank": 40000,
+    "assoc_per_hint": 120,
+    "hint_memory": 10,
+    "coverage_weight": 0.45,
+    "familiarity_weight": 0.1,
+    "negative_weight": 0.6,
+    "temperature": 0.02,
+    "piece_ratio": 0.45,
+    "piece_min_phase": 1,
+    "setter_pool_rank": 20000,
+    "setter_indirect_hints": [
+      3,
+      5
+    ],
+    "setter_indirect_band": [
+      15,
+      60
+    ],
+    "setter_close_band": [
+      2,
+      12
+    ],
+    "think_hint": [
+      5,
+      12
+    ],
+    "think_guess_fraction": [
+      0.1,
+      0.25
+    ]
+  }
+}
