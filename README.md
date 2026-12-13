@@ -34,7 +34,7 @@ python src/server.py
 ### 테스트·실험 다시 돌리기
 
 ```powershell
-python -m unittest discover -s tests
+python -m unittest discover -s etc/tests
 ```
 
 ```powershell
@@ -71,8 +71,8 @@ src/
   sounds.py      사인파 합성 효과음 WAV 생성 (wave)
   web/           화면 (HTML·CSS·JavaScript, 외부 라이브러리 없음)
   experiments/   실험 스크립트 + SVG 그래프 그리는 모듈(svgplot.py)
-tests/           방송 기록 재생 테스트 + AI 플레이어 단위 테스트 (unittest)
-tools/           단어 벡터 전처리 (개발자 PC에서 한 번만 실행, numpy 사용)
+etc/tests/       방송 기록 재생 테스트 + AI 플레이어 단위 테스트 (unittest)
+etc/tools/       단어 벡터 전처리 (개발자 PC에서 한 번만 실행, numpy 사용)
 data/            단어 벡터·어휘·보정값·히든 워드 후보·방송 기록·AI 난이도 설정(bot_profiles.json) (약 28 MB)
 results/         실험 그래프·수치·화면 캡처
 ```
@@ -106,7 +106,7 @@ results/         실험 그래프·수치·화면 캡처
 
 방송에서 누가 정답을 맞혔고 누가 피스를 썼는지 그대로 입력해 봤습니다. 그 결과, 우리 게임이 계산한 최종 점수와 남은 피스가 참가자 6명 모두 방송과 같았습니다. 그래프는 방송 점수와 우리 게임이 계산한 점수를 나란히 보여 줍니다.
 
-또한 정답자가 없으면 다음 힌트로 넘어가는지, 2라운드에서 점수가 두 배로 들어가는지, 피스를 쓰면 개수가 줄어드는지도 확인했습니다.(`tests/test_broadcast_replay.py`, 테스트 4개 통과).
+또한 정답자가 없으면 다음 힌트로 넘어가는지, 2라운드에서 점수가 두 배로 들어가는지, 피스를 쓰면 개수가 줄어드는지도 확인했습니다.(`etc/tests/test_broadcast_replay.py`, 테스트 4개 통과).
 
 ### 4-2. 유사도 보정
 ![유사도 보정](results/similarity_calibration.svg)
@@ -241,7 +241,6 @@ results/         실험 그래프·수치·화면 캡처
 | 도구 | 사용한 곳 | 직접 한 일 |
 |---|---|---|
 | Claude Code (Anthropic, Claude Opus) | 아이디어 정리, 원작 규칙 조사 요약, 서버·게임 엔진·화면·실험 코드 초안 작성, 계획서 초안, README 초안, ppt 초안 제작 | 주제·이름·색 테마·피스 개수·제한시간 등 주요 결정, 원작 규칙과 화면 동작 대조, 브라우저로 직접 플레이하며 버그 확인(힌트 입력칸이 안 비워지는 문제 등), 플레이 중 개선해야 할 점 정리, 실험 결과 해석, 계획서 내용 수정 및 최종본 작성, README 전반적인 내용 확인 후 구체적인 내용 추가 및 최종본 작성, ppt 초안 틀을 기반으로 최종본 제작 후 발표 |
-
 | ChatGPT (OpenAI) | 코드 동작과 실험 결과 해설, README 표현 다듬기, 발표 대본 초안 작성 | 구현 원리와 실험 결과를 검토하고, README에 담을 핵심 내용과 한계를 정리, 발표 대본 수정 및 최종본 작성 |
 
 - 점수 계산은 AI가 만든 코드를 그대로 믿지 않고 방송 기록 재생 테스트로 검증했습니다.
@@ -251,7 +250,7 @@ results/         실험 그래프·수치·화면 캡처
 
 - Windows 11 Home, Python 3.13.5, Git 2.55, Chrome·Edge (Claude 데스크톱 앱 내장 브라우저로 테스트)
 - 실행에 필요한 것: Python 표준 라이브러리만 (http.server, threading, json, secrets, array, wave, math)
-- 전처리에만 사용: numpy (tools/prepare_vectors.py)
+- 전처리에만 사용: numpy (etc/tools/prepare_vectors.py)
 
 ## 10. 참고 출처
 
