@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+*.exe
+/build/
+.claude/
+src/web/sounds/
