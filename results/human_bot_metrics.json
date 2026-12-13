@@ -1,0 +1,298 @@
+{
+  "test_words": 200,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "research_seeds": [
+    11,
+    12
+  ],
+  "temperatures": {
+    "easy": 0.12,
+    "normal": 0.07,
+    "hard": 0.02
+  },
+  "summary": {
+    "easy": {
+      "turns": 1000,
+      "solved_phase1": 0.044,
+      "solved_by_phase2": 0.146,
+      "solved_by_phase3": 0.277,
+      "piece_use_rate": 0.251,
+      "wrong_answer_mean_score": 91.32958257713248,
+      "wrong_answer_mean_cos": 0.31938077741854215,
+      "mean_decision_ms": 122.31977356418889,
+      "by_hints": {
+        "1": {
+          "top1": 0.023,
+          "top5": 0.177,
+          "top10": 0.335,
+          "n": 1000
+        },
+        "2": {
+          "top1": 0.081,
+          "top5": 0.402,
+          "top10": 0.528,
+          "n": 1000
+        },
+        "3": {
+          "top1": 0.164,
+          "top5": 0.48,
+          "top10": 0.587,
+          "n": 1000
+        },
+        "4": {
+          "top1": 0.15568862275449102,
+          "top5": 0.32934131736526945,
+          "top10": 0.46107784431137727,
+          "n": 167
+        },
+        "5": {
+          "top1": 0.15584415584415584,
+          "top5": 0.42857142857142855,
+          "top10": 0.5324675324675324,
+          "n": 77
+        },
+        "6": {
+          "top1": 0.14285714285714285,
+          "top5": 0.42857142857142855,
+          "top10": 0.6071428571428571,
+          "n": 28
+        }
+      },
+      "top1_3plus": 0.15459748036394744
+    },
+    "normal": {
+      "turns": 1000,
+      "solved_phase1": 0.039,
+      "solved_by_phase2": 0.247,
+      "solved_by_phase3": 0.48,
+      "piece_use_rate": 0.482,
+      "wrong_answer_mean_score": 92.66998087954111,
+      "wrong_answer_mean_cos": 0.33899571890921987,
+      "mean_decision_ms": 4.599560667713137,
+      "by_hints": {
+        "1": {
+          "top1": 0.018,
+          "top5": 0.136,
+          "top10": 0.288,
+          "n": 1000
+        },
+        "2": {
+          "top1": 0.157,
+          "top5": 0.517,
+          "top10": 0.628,
+          "n": 1000
+        },
+        "3": {
+          "top1": 0.318,
+          "top5": 0.724,
+          "top10": 0.809,
+          "n": 1000
+        },
+        "4": {
+          "top1": 0.33532934131736525,
+          "top5": 0.688622754491018,
+          "top10": 0.7844311377245509,
+          "n": 167
+        },
+        "5": {
+          "top1": 0.3116883116883117,
+          "top5": 0.7402597402597403,
+          "top10": 0.8181818181818182,
+          "n": 77
+        },
+        "6": {
+          "top1": 0.5,
+          "top5": 0.8214285714285714,
+          "top10": 0.8571428571428571,
+          "n": 28
+        }
+      },
+      "top1_3plus": 0.3662544132514192
+    },
+    "hard": {
+      "turns": 1000,
+      "solved_phase1": 0.037,
+      "solved_by_phase2": 0.36,
+      "solved_by_phase3": 0.639,
+      "piece_use_rate": 0.402,
+      "wrong_answer_mean_score": 93.73390275952694,
+      "wrong_answer_mean_cos": 0.3568906375657692,
+      "mean_decision_ms": 5.59985360683854,
+      "by_hints": {
+        "1": {
+          "top1": 0.017,
+          "top5": 0.087,
+          "top10": 0.219,
+          "n": 1000
+        },
+        "2": {
+          "top1": 0.253,
+          "top5": 0.554,
+          "top10": 0.683,
+          "n": 1000
+        },
+        "3": {
+          "top1": 0.477,
+          "top5": 0.757,
+          "top10": 0.853,
+          "n": 1000
+        },
+        "4": {
+          "top1": 0.5089820359281437,
+          "top5": 0.7305389221556886,
+          "top10": 0.8383233532934131,
+          "n": 167
+        },
+        "5": {
+          "top1": 0.5714285714285714,
+          "top5": 0.8181818181818182,
+          "top10": 0.9090909090909091,
+          "n": 77
+        },
+        "6": {
+          "top1": 0.6428571428571429,
+          "top5": 0.8571428571428571,
+          "top10": 0.9285714285714286,
+          "n": 28
+        }
+      },
+      "top1_3plus": 0.5500669375534645
+    },
+    "research": {
+      "turns": 400,
+      "solved_phase1": 0.535,
+      "solved_by_phase2": 1.0,
+      "solved_by_phase3": 1.0,
+      "piece_use_rate": 0.465,
+      "wrong_answer_mean_score": 86.3510752688172,
+      "wrong_answer_mean_cos": 0.2649528632390598,
+      "mean_decision_ms": 165.05579224445933,
+      "by_hints": {
+        "1": {
+          "top1": 0.4775,
+          "top5": 0.9325,
+          "top10": 0.9975,
+          "n": 400
+        },
+        "2": {
+          "top1": 1,
+          "top5": 1,
+          "top10": 1,
+          "n": 400
+        },
+        "3": {
+          "top1": 1,
+          "top5": 1,
+          "top10": 1,
+          "n": 400
+        },
+        "4": {
+          "top1": 1,
+          "top5": 1,
+          "top10": 1,
+          "n": 68
+        },
+        "5": {
+          "top1": 1,
+          "top5": 1,
+          "top10": 1,
+          "n": 34
+        },
+        "6": {
+          "top1": 1,
+          "top5": 1,
+          "top10": 1,
+          "n": 13
+        }
+      },
+      "top1_3plus": 1
+    }
+  },
+  "random_noun_mean_score": 73.8055,
+  "random_noun_mean_cos": 0.15379151424969517,
+  "diversity": {
+    "easy": {
+      "mean_distinct_of_5": 3.683333333333333,
+      "all_identical_rate": 0.03333333333333333
+    },
+    "normal": {
+      "mean_distinct_of_5": 2.5,
+      "all_identical_rate": 0.21666666666666667
+    },
+    "hard": {
+      "mean_distinct_of_5": 1.5,
+      "all_identical_rate": 0.55
+    }
+  },
+  "gajami_case": {
+    "hidden": "돌고래",
+    "hints": [
+      [
+        "가자미",
+        96.0
+      ]
+    ],
+    "easy": {
+      "p_dolphin": 0.0,
+      "sampled_dolphin_rate": 0.0,
+      "most_common": [
+        "오징어",
+        "갈치",
+        "물고기",
+        "새우",
+        "농어"
+      ]
+    },
+    "normal": {
+      "p_dolphin": 0.0086,
+      "sampled_dolphin_rate": 0.01,
+      "most_common": [
+        "오징어",
+        "갈치",
+        "해산물",
+        "향신료",
+        "조개"
+      ]
+    },
+    "hard": {
+      "p_dolphin": 0.0,
+      "sampled_dolphin_rate": 0.0,
+      "most_common": [
+        "고등어",
+        "오징어",
+        "갈치",
+        "해산물"
+      ]
+    },
+    "research_rank_of_dolphin": 1,
+    "research_top5": [
+      "돌고래",
+      "돼지고기",
+      "쇠고기",
+      "닭고기",
+      "마찬가지"
+    ]
+  },
+  "tournament": {
+    "easy": {
+      "win_rate": 0.16666666666666666,
+      "mean_score": 9
+    },
+    "normal": {
+      "win_rate": 0.2916666666666667,
+      "mean_score": 11.083333333333334
+    },
+    "hard": {
+      "win_rate": 0.5416666666666666,
+      "mean_score": 14.875
+    }
+  },
+  "human_comparison": "no human play data yet — to be measured in play-tests",
+  "seconds": 822
+}

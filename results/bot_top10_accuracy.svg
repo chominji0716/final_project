@@ -1,0 +1,62 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='470' viewBox='0 0 760 470' font-family='Malgun Gothic, Apple SD Gothic Neo, sans-serif'>
+<rect width='760' height='470' fill='white'/>
+<text x='380.0' y='28' font-size='17' text-anchor='middle' font-weight='bold'>AI 추리 봇: 공개된 힌트 수에 따른 정답 적중률</text>
+<line x1='78' x2='736' y1='404.0' y2='404.0' stroke='#e6e6e6'/>
+<text x='70' y='408.0' font-size='12' text-anchor='end'>0</text>
+<line x1='78' x2='736' y1='334.0' y2='334.0' stroke='#e6e6e6'/>
+<text x='70' y='338.0' font-size='12' text-anchor='end'>20</text>
+<line x1='78' x2='736' y1='264.0' y2='264.0' stroke='#e6e6e6'/>
+<text x='70' y='268.0' font-size='12' text-anchor='end'>40</text>
+<line x1='78' x2='736' y1='194.0' y2='194.0' stroke='#e6e6e6'/>
+<text x='70' y='198.0' font-size='12' text-anchor='end'>60</text>
+<line x1='78' x2='736' y1='124.0' y2='124.0' stroke='#e6e6e6'/>
+<text x='70' y='128.0' font-size='12' text-anchor='end'>80</text>
+<line x1='78' x2='736' y1='54.0' y2='54.0' stroke='#e6e6e6'/>
+<text x='70' y='58.0' font-size='12' text-anchor='end'>100</text>
+<line y1='54' y2='404' x1='78.0' x2='78.0' stroke='#f0f0f0'/>
+<text x='78.0' y='422' font-size='12' text-anchor='middle'>1</text>
+<line y1='54' y2='404' x1='209.6' x2='209.6' stroke='#f0f0f0'/>
+<text x='209.6' y='422' font-size='12' text-anchor='middle'>2</text>
+<line y1='54' y2='404' x1='341.2' x2='341.2' stroke='#f0f0f0'/>
+<text x='341.2' y='422' font-size='12' text-anchor='middle'>3</text>
+<line y1='54' y2='404' x1='472.8' x2='472.8' stroke='#f0f0f0'/>
+<text x='472.8' y='422' font-size='12' text-anchor='middle'>4</text>
+<line y1='54' y2='404' x1='604.4' x2='604.4' stroke='#f0f0f0'/>
+<text x='604.4' y='422' font-size='12' text-anchor='middle'>5</text>
+<line y1='54' y2='404' x1='736.0' x2='736.0' stroke='#f0f0f0'/>
+<text x='736.0' y='422' font-size='12' text-anchor='middle'>6</text>
+<rect x='78' y='54' width='658' height='350' fill='none' stroke='#333'/>
+<text x='407.0' y='452' font-size='14' text-anchor='middle'>공개된 힌트 수 k [개]</text>
+<text transform='translate(20,229.0) rotate(-90)' font-size='14' text-anchor='middle'>정답이 상위 10개 후보에 든 비율 [%]</text>
+<polyline points='78.0,383.4 209.6,404.0 341.2,362.8 472.8,362.8 604.4,383.4 736.0,383.4' fill='none' stroke='#2f6fb2' stroke-width='2.2'/>
+<circle cx='78.0' cy='383.4' r='3.5' fill='#2f6fb2'/>
+<circle cx='209.6' cy='404.0' r='3.5' fill='#2f6fb2'/>
+<circle cx='341.2' cy='362.8' r='3.5' fill='#2f6fb2'/>
+<circle cx='472.8' cy='362.8' r='3.5' fill='#2f6fb2'/>
+<circle cx='604.4' cy='383.4' r='3.5' fill='#2f6fb2'/>
+<circle cx='736.0' cy='383.4' r='3.5' fill='#2f6fb2'/>
+<polyline points='78.0,136.4 209.6,54.0 341.2,54.0 472.8,54.0 604.4,54.0 736.0,54.0' fill='none' stroke='#d1495b' stroke-width='2.2'/>
+<circle cx='78.0' cy='136.4' r='3.5' fill='#d1495b'/>
+<circle cx='209.6' cy='54.0' r='3.5' fill='#d1495b'/>
+<circle cx='341.2' cy='54.0' r='3.5' fill='#d1495b'/>
+<circle cx='472.8' cy='54.0' r='3.5' fill='#d1495b'/>
+<circle cx='604.4' cy='54.0' r='3.5' fill='#d1495b'/>
+<circle cx='736.0' cy='54.0' r='3.5' fill='#d1495b'/>
+<polyline points='78.0,66.3 209.6,54.0 341.2,54.0 472.8,54.0 604.4,54.0 736.0,54.0' fill='none' stroke='#3a9d6a' stroke-width='2.2'/>
+<circle cx='78.0' cy='66.3' r='3.5' fill='#3a9d6a'/>
+<circle cx='209.6' cy='54.0' r='3.5' fill='#3a9d6a'/>
+<circle cx='341.2' cy='54.0' r='3.5' fill='#3a9d6a'/>
+<circle cx='472.8' cy='54.0' r='3.5' fill='#3a9d6a'/>
+<circle cx='604.4' cy='54.0' r='3.5' fill='#3a9d6a'/>
+<circle cx='736.0' cy='54.0' r='3.5' fill='#3a9d6a'/>
+<line x1='78' x2='736' y1='403.6' y2='403.6' stroke='#888' stroke-dasharray='6 4' stroke-width='1.5'/>
+<rect x='480.0' y='185.0' width='254.0' height='82' fill='white' fill-opacity='.85'/>
+<line x1='486.0' x2='504.0' y1='197.0' y2='197.0' stroke='#2f6fb2' stroke-width='2.5'/>
+<text x='512.0' y='201.0' font-size='12.5'>방송 힌트 + 방송 유사도 (n=17)</text>
+<line x1='486.0' x2='504.0' y1='216.0' y2='216.0' stroke='#d1495b' stroke-width='2.5'/>
+<text x='512.0' y='220.0' font-size='12.5'>방송 힌트 + 우리 엔진 유사도 (n=17)</text>
+<line x1='486.0' x2='504.0' y1='235.0' y2='235.0' stroke='#3a9d6a' stroke-width='2.5'/>
+<text x='512.0' y='239.0' font-size='12.5'>자체 대국 (AI 출제자) (n=314)</text>
+<line x1='486.0' x2='504.0' y1='254.0' y2='254.0' stroke='#888' stroke-width='2.5'/>
+<text x='512.0' y='258.0' font-size='12.5'>무작위 추측 (0.12%)</text>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "alphabet": "ABCDEFGHJKLMNPQRSTUVWXYZ23456789",
+  "code_space": 1073741824,
+  "trials_per_point": 1000,
+  "rows": [
+    {
+      "n": 2000,
+      "simulated": 0.005,
+      "theory": 0.00186,
+      "diff_pp": 0.31,
+      "std_err_pp": 0.14
+    },
+    {
+      "n": 5000,
+      "simulated": 0.013,
+      "theory": 0.01157,
+      "diff_pp": 0.14,
+      "std_err_pp": 0.34
+    },
+    {
+      "n": 10000,
+      "simulated": 0.047,
+      "theory": 0.04549,
+      "diff_pp": 0.15,
+      "std_err_pp": 0.66
+    },
+    {
+      "n": 15000,
+      "simulated": 0.119,
+      "theory": 0.09947,
+      "diff_pp": 1.95,
+      "std_err_pp": 0.95
+    },
+    {
+      "n": 20000,
+      "simulated": 0.16,
+      "theory": 0.16994,
+      "diff_pp": -0.99,
+      "std_err_pp": 1.19
+    },
+    {
+      "n": 30000,
+      "simulated": 0.312,
+      "theory": 0.34235,
+      "diff_pp": -3.04,
+      "std_err_pp": 1.5
+    }
+  ],
+  "n10000": {
+    "n": 10000,
+    "simulated": 0.047,
+    "theory": 0.04549,
+    "diff_pp": 0.15,
+    "std_err_pp": 0.66
+  },
+  "letter_chi_square": 33.53,
+  "chi_square_df": 31,
+  "seconds": 44.4
+}

@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='470' viewBox='0 0 760 470' font-family='Malgun Gothic, Apple SD Gothic Neo, sans-serif'>
+<rect width='760' height='470' fill='white'/>
+<text x='380.0' y='28' font-size='17' text-anchor='middle' font-weight='bold'>AI끼리 대국 24판 (EASY vs NORMAL vs HARD)</text>
+<line x1='78' x2='736' y1='404.0' y2='404.0' stroke='#e6e6e6'/>
+<text x='70' y='408.0' font-size='12' text-anchor='end'>0</text>
+<line x1='78' x2='736' y1='301.7' y2='301.7' stroke='#e6e6e6'/>
+<text x='70' y='305.7' font-size='12' text-anchor='end'>5</text>
+<line x1='78' x2='736' y1='199.4' y2='199.4' stroke='#e6e6e6'/>
+<text x='70' y='203.4' font-size='12' text-anchor='end'>10</text>
+<line x1='78' x2='736' y1='97.1' y2='97.1' stroke='#e6e6e6'/>
+<text x='70' y='101.1' font-size='12' text-anchor='end'>15</text>
+<rect x='105.4' y='219.9' width='80.2' height='184.1' fill='#2f6fb2'/>
+<text x='145.5' y='214.9' font-size='11.5' text-anchor='middle'>9</text>
+<rect x='324.8' y='177.2' width='80.2' height='226.8' fill='#2f6fb2'/>
+<text x='364.9' y='172.2' font-size='11.5' text-anchor='middle'>11.083</text>
+<rect x='544.1' y='99.7' width='80.2' height='304.3' fill='#2f6fb2'/>
+<text x='584.2' y='94.7' font-size='11.5' text-anchor='middle'>14.875</text>
+<rect x='90' y='58' width='14' height='10' fill='#2f6fb2'/>
+<text x='110' y='68' font-size='12.5'>평균 점수</text>
+<rect x='187.7' y='369.9' width='80.2' height='34.1' fill='#d1495b'/>
+<text x='227.8' y='364.9' font-size='11.5' text-anchor='middle'>1.667</text>
+<rect x='407.0' y='344.3' width='80.2' height='59.7' fill='#d1495b'/>
+<text x='447.1' y='339.3' font-size='11.5' text-anchor='middle'>2.917</text>
+<rect x='626.3' y='293.2' width='80.2' height='110.8' fill='#d1495b'/>
+<text x='666.5' y='288.2' font-size='11.5' text-anchor='middle'>5.417</text>
+<rect x='90' y='77' width='14' height='10' fill='#d1495b'/>
+<text x='110' y='87' font-size='12.5'>승률 ×10</text>
+<text x='187.7' y='422' font-size='12.5' text-anchor='middle'>EASY</text>
+<text x='407.0' y='422' font-size='12.5' text-anchor='middle'>NORMAL</text>
+<text x='626.3' y='422' font-size='12.5' text-anchor='middle'>HARD</text>
+<rect x='78' y='54' width='658' height='350' fill='none' stroke='#333'/>
+<text transform='translate(20,229.0) rotate(-90)' font-size='14' text-anchor='middle'>점수 [점] / 승률 [×10]</text>
+</svg>

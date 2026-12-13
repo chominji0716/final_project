@@ -1,0 +1,49 @@
+{
+  "pairs_total": 74,
+  "pairs_used": 65,
+  "missing_words": [
+    "나무-삼투압",
+    "나무-딱딱함",
+    "나무-질책",
+    "질문-꾸중",
+    "질문-오답",
+    "대기-성급함",
+    "영화관-데이트코스",
+    "우비-소설",
+    "우비-우산"
+  ],
+  "spearman_raw_cos": 0.4114,
+  "spearman_z": 0.58,
+  "models": {
+    "A: 100·cos (기준)": {
+      "cv_mae": 57.6,
+      "train_mae": 57.6
+    },
+    "B: 로지스틱(cos)": {
+      "cv_mae": 10.19,
+      "train_mae": 10.08
+    },
+    "C: 로지스틱(z) ★": {
+      "cv_mae": 9.7,
+      "train_mae": 9.49
+    },
+    "D: 3차 다항식(z)": {
+      "cv_mae": 10.95,
+      "train_mae": 9.6
+    }
+  },
+  "calibration": {
+    "a": 0.6521558883760987,
+    "b": 1.1298127199027297
+  },
+  "threshold95": {
+    "tp": 11,
+    "tn": 34,
+    "fp": 5,
+    "fn": 15,
+    "agreement": 0.6923,
+    "best_cutoff_z": 2.95,
+    "best_cutoff_agreement": 0.7231,
+    "always_below_95_baseline": 0.6
+  }
+}
