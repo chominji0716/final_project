@@ -20,7 +20,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 HANGUL_WORD = re.compile(r"^[가-힣]{1,6}$")
 NEIGHBORS_PER_WORD = 100

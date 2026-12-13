@@ -1,6 +1,6 @@
 """Experiment 0 — rule check: replay the broadcast through the game engine.
 
-Uses the same replay as tests/test_broadcast_replay.py and writes the comparison of
+Uses the same replay as etc/tests/test_broadcast_replay.py and writes the comparison of
 final scores (broadcast vs. our engine) to results/.
     python src/experiments/exp_replay.py
 """
@@ -9,7 +9,7 @@ import sys
 from common import ROOT, RESULTS, load_broadcast, save_json
 from svgplot import bar_chart
 
-sys.path.insert(0, str(ROOT / "tests"))
+sys.path.insert(0, str(ROOT / "etc" / "tests"))
 from test_broadcast_replay import play  # noqa: E402
 
 
